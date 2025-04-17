@@ -21,16 +21,16 @@ Members of the CHAOSS Asia community take turns in welcoming newer contributors 
 |June 22      |          |
 |June 29      |          |
 |July 6      |Divya Mohan          |
-|July 13      |          |
+|July 13      |Xiaoya Xia          |
 |July 20      |          |
 |July 27      |          |
 |August 3      |Divya Mohan          |
-|August 10      |          |
+|August 10      |Xiaoya Xia          |
 |August 17      |          |
 |August 24      |          |
 |August 31      |          |
 |Sept 7      |Divya Mohan          |
-|Sept 14      |          |
+|Sept 14      |Xiaoya Xia          |
 |Sept 21      |          |
 |Sept 28      |          |
 |Oct 5      |Divya Mohan          |
@@ -43,6 +43,6 @@ Members of the CHAOSS Asia community take turns in welcoming newer contributors 
 |Nov 23      |          |
 |Nov 30      |Divya Mohan          |
 |Dec 7      |         |
-|Dec 14      |          |
+|Dec 14      |Xiaoya Xia          |
 |Dec 21      |CHAOSS year-end break           |
 |Dec 28      |CHAOSS year-end break           |
