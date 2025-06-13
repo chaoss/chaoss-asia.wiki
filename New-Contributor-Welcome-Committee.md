@@ -16,10 +16,10 @@ Members of the CHAOSS Asia community take turns in welcoming newer contributors 
 |May 18      |          |
 |May 25      |          |
 |June 1      |Divya Mohan          |
-|June 8      |          |
-|June 15      |          |
-|June 22      |          |
-|June 29      |          |
+|June 8       | Leon N         |
+|June 15      |  Leon N        |
+|June 22      |  Leon N        |
+|June 29      |  Leon N        |
 |July 6      |Divya Mohan          |
 |July 13      |Xiaoya Xia          |
 |July 20      |          |
